@@ -121,7 +121,7 @@ La sincronización solo aplica para usuarios premium activos.
 
 ## HU05 – Presupuestos por categoría
 
-**Rol:** Usuario Premium
+**Rol:** Usuario Premium<br>
 **Encargada:** Sofía Arias
 
 ### Descripción
@@ -138,6 +138,7 @@ Como usuario Premium, quiero definir límites de gasto, para controlar mi presup
 ## HU06 – Alertas de sobregasto
 
 **Rol:** Usuario Premium
+
 **Encargada:** Sofía Arias
 
 ### Descripción
