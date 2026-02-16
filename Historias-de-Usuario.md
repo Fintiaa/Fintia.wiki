@@ -13,69 +13,225 @@
 | [HU11](#hu11--recordatorios-de-registro) | Recordatorios de registro | Como usuario Free quiero recibir recordatorios para no olvidar registrar mis gastos. |
 | [HU12](#hu12--objetivos-de-ahorro) | Objetivos de ahorro | Como usuario Premium quiero definir metas de ahorro y ver mi progreso. |
 
-
 ---
 
 ## HU01 – Gestión de transacciones (CRUD)
 
-*(Aquí luego pondrás el detalle de la HU01)*
+**Rol:** Usuario Free  
+**Prioridad:** Alta  
+**Tipo:** Funcional (MVP)
+
+### Descripción
+Como usuario Free, quiero registrar, editar y eliminar mis transacciones (gastos e ingresos), para llevar control de mi dinero de forma organizada.
+
+### Flujo principal
+1. El usuario accede al dashboard.
+2. Presiona “Agregar transacción”.
+3. Completa el formulario.
+4. Guarda la transacción.
+5. El sistema actualiza el balance y la lista.
+
+### Criterios de aceptación
+- [ ] Crear transacción con monto, fecha, categoría y descripción
+- [ ] Editar transacciones existentes
+- [ ] Eliminar transacciones
+- [ ] Listado filtrable por fecha y categoría
+- [ ] Actualización automática del dashboard
+
+### Reglas de negocio
+- El monto debe ser mayor a 0
+- La fecha no puede ser futura
+- La categoría es obligatoria
+
+### Datos requeridos
+Monto, fecha, tipo, categoría, descripción
+
+### Resultado esperado
+El balance financiero refleja correctamente la información ingresada.
 
 ---
 
 ## HU02 – Dashboard financiero
 
-*(Aquí luego pondrás el detalle de la HU02)*
+**Rol:** Usuario Free  
+**Prioridad:** Alta  
+**Tipo:** Funcional (MVP)
+
+### Descripción
+Como usuario Free, quiero visualizar mis ingresos, gastos y balance, para entender rápidamente mi situación financiera.
+
+### Flujo principal
+1. El usuario inicia sesión.
+2. Accede al dashboard.
+3. Visualiza resumen mensual y gráficos.
+
+### Criterios de aceptación
+- [ ] Mostrar balance total
+- [ ] Mostrar ingresos y gastos del mes
+- [ ] Gráfico por categorías
+- [ ] Cambio de rango de fechas
+
+### Reglas de negocio
+- El dashboard se actualiza con cada transacción
+- Solo muestra información del usuario autenticado
+
+### Datos requeridos
+Transacciones registradas del usuario
+
+### Resultado esperado
+El usuario comprende su estado financiero de forma inmediata.
 
 ---
 
 ## HU03 – Categorización de transacciones
 
-*(Aquí luego pondrás el detalle de la HU03)*
+**Rol:** Usuario Free  
+**Prioridad:** Alta  
+**Tipo:** Funcional
+
+### Descripción
+Como usuario Free, quiero asignar categorías a mis transacciones, para analizar mejor mis gastos.
+
+### Criterios de aceptación
+- [ ] Seleccionar categoría al crear o editar
+- [ ] Categorías predeterminadas
+- [ ] Filtrar por categoría
+- [ ] Visualización agrupada en dashboard
+
+### Reglas de negocio
+Toda transacción debe tener categoría asignada.
 
 ---
 
 ## HU04 – Sincronización automática
 
-*(Aquí luego pondrás el detalle de la HU04)*
+**Rol:** Usuario Premium  
+**Prioridad:** Alta  
+**Tipo:** Premium
+
+### Descripción
+Como usuario Premium, quiero que mis transacciones se sincronicen automáticamente, para evitar registro manual.
+
+### Criterios de aceptación
+- [ ] Conectar cuentas financieras
+- [ ] Importar transacciones automáticamente
+- [ ] Clasificación automática
+- [ ] No duplicar registros
+
+### Reglas de negocio
+La sincronización solo aplica para usuarios premium activos.
 
 ---
 
 ## HU05 – Presupuestos por categoría
 
-*(Aquí luego pondrás el detalle de la HU05)*
+**Rol:** Usuario Premium
+
+### Descripción
+Como usuario Premium, quiero definir límites de gasto, para controlar mi presupuesto mensual.
+
+### Criterios de aceptación
+- [ ] Crear presupuesto
+- [ ] Editar presupuesto
+- [ ] Visualizar progreso
+- [ ] Reinicio mensual
 
 ---
 
 ## HU06 – Alertas de sobregasto
 
-*(Aquí luego pondrás el detalle de la HU06)*
+**Rol:** Usuario Premium
+
+### Descripción
+Como usuario Premium, quiero recibir alertas cuando supere mis límites.
+
+### Criterios de aceptación
+- [ ] Notificación al 80%
+- [ ] Notificación al 100%
+- [ ] Mostrar categoría afectada
+- [ ] Historial de alertas
 
 ---
 
 ## HU07 – Exportación de reportes
 
-*(Aquí luego pondrás el detalle de la HU07)*
+**Rol:** Usuario Premium
+
+### Descripción
+Como usuario Premium, quiero exportar reportes financieros.
+
+### Criterios de aceptación
+- [ ] Selección de rango de fechas
+- [ ] Exportar PDF o Excel
+- [ ] Incluir gráficos
 
 ---
 
 ## HU08 – Categorías personalizadas
 
-*(Aquí luego pondrás el detalle de la HU08)*
+**Rol:** Usuario Free
+
+### Descripción
+Como usuario Free, quiero crear mis propias categorías.
+
+### Criterios de aceptación
+- [ ] Crear categoría
+- [ ] Editar categoría
+- [ ] Eliminar categoría
+- [ ] Evitar duplicados
 
 ---
 
 ## HU09 – Insights financieros
 
-*(Aquí luego pondrás el detalle de la HU09)*
+**Rol:** Usuario Premium
+
+### Descripción
+Como usuario Premium, quiero recibir análisis automáticos de mis hábitos.
+
+### Criterios de aceptación
+- [ ] Análisis mensual
+- [ ] Sugerencias de ahorro
+- [ ] Visualización en dashboard
 
 ---
 
 ## HU10 – Comparación entre períodos
 
-*(Aquí luego pondrás el detalle de la HU10)*
+**Rol:** Usuario Premium
+
+### Descripción
+Como usuario Premium, quiero comparar gastos entre meses.
+
+### Criterios de aceptación
+- [ ] Seleccionar dos periodos
+- [ ] Mostrar variación porcentual
+- [ ] Gráficas comparativas
 
 ---
 
 ## HU11 – Recordatorios de registro
 
-*(Aquí*
+**Rol:** Usuario Free
+
+### Descripción
+Como usuario Free, quiero recibir recordatorios para registrar gastos.
+
+### Criterios de aceptación
+- [ ] Activar/desactivar recordatorios
+- [ ] Notificación por inactividad
+- [ ] No intrusivo
+
+---
+
+## HU12 – Objetivos de ahorro
+
+**Rol:** Usuario Premium
+
+### Descripción
+Como usuario Premium, quiero definir metas de ahorro.
+
+### Criterios de aceptación
+- [ ] Crear objetivo
+- [ ] Ver progreso
+- [ ] Editar o eliminar objetivo
