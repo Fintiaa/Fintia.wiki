@@ -1,3 +1,3 @@
 Welcome to the Fintia wiki!
 
-* * Historias de usuario
+* Historias de usuario
