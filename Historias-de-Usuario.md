@@ -121,7 +121,7 @@ La sincronización solo aplica para usuarios premium activos.
 
 ## HU05 – Presupuestos por categoría
 
-**Rol:** Usuario Premium
+**Rol:** Usuario Premium 
 **Encargada:** Sofía Arias
 
 ### Descripción
