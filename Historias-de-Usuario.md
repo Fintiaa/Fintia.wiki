@@ -137,8 +137,7 @@ Como usuario Premium, quiero definir límites de gasto, para controlar mi presup
 
 ## HU06 – Alertas de sobregasto
 
-**Rol:** Usuario Premium
-
+**Rol:** Usuario Premium<br>
 **Encargada:** Sofía Arias
 
 ### Descripción
@@ -154,7 +153,7 @@ Como usuario Premium, quiero recibir alertas cuando supere mis límites.
 
 ## HU07 – Exportación de reportes
 
-**Rol:** Usuario Premium
+**Rol:** Usuario Premium<br>
 **Encargada:** Manuela Galarza
 
 ### Descripción
@@ -169,7 +168,7 @@ Como usuario Premium, quiero exportar reportes financieros.
 
 ## HU08 – Categorías personalizadas
 
-**Rol:** Usuario Free
+**Rol:** Usuario Free<br>
 **Encargada:** Manuela Galarza
 
 ### Descripción
@@ -185,7 +184,7 @@ Como usuario Free, quiero crear mis propias categorías.
 
 ## HU09 – Insights financieros
 
-**Rol:** Usuario Premium
+**Rol:** Usuario Premium<br>
 **Encargada:** Manuela Galarza
 
 ### Descripción
@@ -200,7 +199,7 @@ Como usuario Premium, quiero recibir análisis automáticos de mis hábitos.
 
 ## HU10 – Comparación entre períodos
 
-**Rol:** Usuario Premium
+**Rol:** Usuario Premium<br>
 **Encargada:** Alejandra Sanabria
 
 ### Descripción
@@ -215,7 +214,7 @@ Como usuario Premium, quiero comparar gastos entre meses.
 
 ## HU11 – Recordatorios de registro
 
-**Rol:** Usuario Free
+**Rol:** Usuario Free<br>
 **Encargada:** Alejandra Sanabria
 
 ### Descripción
@@ -230,7 +229,7 @@ Como usuario Free, quiero recibir recordatorios para registrar gastos.
 
 ## HU12 – Objetivos de ahorro
 
-**Rol:** Usuario Premium
+**Rol:** Usuario Premium<br>
 **Encargada:** Alejandra Sanabria
 
 ### Descripción
