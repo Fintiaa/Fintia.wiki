@@ -1,5 +1,3 @@
-# 📑 Historias de Usuario — FINTIA
-
 | ID | Nombre | Resumen |
 |----|------|------|
 | [HU01](#hu01--gestión-de-transacciones-crud) | Gestión de transacciones (CRUD) | Como usuario Free quiero registrar, editar y eliminar mis transacciones para llevar control organizado de mi dinero. |
