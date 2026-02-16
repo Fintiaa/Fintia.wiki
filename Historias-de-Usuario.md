@@ -18,8 +18,7 @@
 ## HU01 – Gestión de transacciones (CRUD)
 
 **Rol:** Usuario Free  
-**Prioridad:** Alta  
-**Tipo:** Funcional (MVP)
+**Encargada:** Sara García
 
 ### Descripción
 Como usuario Free, quiero registrar, editar y eliminar mis transacciones (gastos e ingresos), para llevar control de mi dinero de forma organizada.
@@ -54,8 +53,7 @@ El balance financiero refleja correctamente la información ingresada.
 ## HU02 – Dashboard financiero
 
 **Rol:** Usuario Free  
-**Prioridad:** Alta  
-**Tipo:** Funcional (MVP)
+**Encargada:** Sara García
 
 ### Descripción
 Como usuario Free, quiero visualizar mis ingresos, gastos y balance, para entender rápidamente mi situación financiera.
@@ -86,8 +84,7 @@ El usuario comprende su estado financiero de forma inmediata.
 ## HU03 – Categorización de transacciones
 
 **Rol:** Usuario Free  
-**Prioridad:** Alta  
-**Tipo:** Funcional
+**Encargada:** Sara García
 
 ### Descripción
 Como usuario Free, quiero asignar categorías a mis transacciones, para analizar mejor mis gastos.
@@ -106,8 +103,7 @@ Toda transacción debe tener categoría asignada.
 ## HU04 – Sincronización automática
 
 **Rol:** Usuario Premium  
-**Prioridad:** Alta  
-**Tipo:** Premium
+**Encargada:** Sofía Arias
 
 ### Descripción
 Como usuario Premium, quiero que mis transacciones se sincronicen automáticamente, para evitar registro manual.
@@ -126,6 +122,7 @@ La sincronización solo aplica para usuarios premium activos.
 ## HU05 – Presupuestos por categoría
 
 **Rol:** Usuario Premium
+**Encargada:** Sofía Arias
 
 ### Descripción
 Como usuario Premium, quiero definir límites de gasto, para controlar mi presupuesto mensual.
@@ -141,6 +138,7 @@ Como usuario Premium, quiero definir límites de gasto, para controlar mi presup
 ## HU06 – Alertas de sobregasto
 
 **Rol:** Usuario Premium
+**Encargada:** Sofía Arias
 
 ### Descripción
 Como usuario Premium, quiero recibir alertas cuando supere mis límites.
@@ -156,6 +154,7 @@ Como usuario Premium, quiero recibir alertas cuando supere mis límites.
 ## HU07 – Exportación de reportes
 
 **Rol:** Usuario Premium
+**Encargada:** Manuela Galarza
 
 ### Descripción
 Como usuario Premium, quiero exportar reportes financieros.
@@ -170,6 +169,7 @@ Como usuario Premium, quiero exportar reportes financieros.
 ## HU08 – Categorías personalizadas
 
 **Rol:** Usuario Free
+**Encargada:** Manuela Galarza
 
 ### Descripción
 Como usuario Free, quiero crear mis propias categorías.
@@ -185,6 +185,7 @@ Como usuario Free, quiero crear mis propias categorías.
 ## HU09 – Insights financieros
 
 **Rol:** Usuario Premium
+**Encargada:** Manuela Galarza
 
 ### Descripción
 Como usuario Premium, quiero recibir análisis automáticos de mis hábitos.
@@ -199,6 +200,7 @@ Como usuario Premium, quiero recibir análisis automáticos de mis hábitos.
 ## HU10 – Comparación entre períodos
 
 **Rol:** Usuario Premium
+**Encargada:** Alejandra Sanabria
 
 ### Descripción
 Como usuario Premium, quiero comparar gastos entre meses.
@@ -213,6 +215,7 @@ Como usuario Premium, quiero comparar gastos entre meses.
 ## HU11 – Recordatorios de registro
 
 **Rol:** Usuario Free
+**Encargada:** Alejandra Sanabria
 
 ### Descripción
 Como usuario Free, quiero recibir recordatorios para registrar gastos.
@@ -227,6 +230,7 @@ Como usuario Free, quiero recibir recordatorios para registrar gastos.
 ## HU12 – Objetivos de ahorro
 
 **Rol:** Usuario Premium
+**Encargada:** Alejandra Sanabria
 
 ### Descripción
 Como usuario Premium, quiero definir metas de ahorro.
