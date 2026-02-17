@@ -186,6 +186,12 @@ Como usuario Free, quiero crear mis propias categorías.
 - [ ] Eliminar categoría
 - [ ] Evitar duplicados
 
+### Vistas
+
+<img width="805" height="505" alt="image" src="https://github.com/user-attachments/assets/3f263659-191a-4d3c-8296-9d1bfbe0a64a" />
+<img width="262" height="557" alt="image" src="https://github.com/user-attachments/assets/b76c401d-66ef-4d41-bd9e-156083d03bff" />
+
+
 ---
 
 ## HU09 – Insights financieros
@@ -200,6 +206,11 @@ Como usuario Premium, quiero recibir análisis automáticos de mis hábitos.
 - [ ] Análisis mensual
 - [ ] Sugerencias de ahorro
 - [ ] Visualización en dashboard
+
+### Vistas
+
+<img width="266" height="531" alt="image" src="https://github.com/user-attachments/assets/fe64db1e-9e85-4ce0-ae0d-94b58a8c63e4" />
+<img width="696" height="443" alt="image" src="https://github.com/user-attachments/assets/b13f382e-680a-4277-b9db-d0f0d3a0d91c" />
 
 ---
 
