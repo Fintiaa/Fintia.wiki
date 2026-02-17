@@ -271,3 +271,7 @@ Como usuario Premium, quiero definir metas de ahorro.
 - [ ] Crear objetivo
 - [ ] Ver progreso
 - [ ] Editar o eliminar objetivo
+### Vistas
+<img width="700" height="503" alt="image" src="https://github.com/user-attachments/assets/5895c1e2-5f90-4af8-b0ef-f19fc6244984" />
+<img width="266" height="531" alt="image" src="https://github.com/user-attachments/assets/f643cfbd-1d3e-402c-9db7-f1ae45dbc3c3" />
+
