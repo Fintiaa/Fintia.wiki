@@ -163,6 +163,10 @@ Como usuario Premium, quiero recibir alertas cuando supere mis límites.
 - [ ] Mostrar categoría afectada
 - [ ] Historial de alertas
 
+
+### Vistas
+<img width="204" height="213" alt="image" src="https://github.com/user-attachments/assets/7bcb0851-a0e7-4f43-9852-6774e1d8cab7" />
+
 ---
 
 ## HU07 – Exportación de reportes
