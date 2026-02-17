@@ -255,6 +255,11 @@ Como usuario Free, quiero recibir recordatorios para registrar gastos.
 - [ ] Notificación por inactividad
 - [ ] No intrusivo
 
+### Vistas
+<img width="759" height="540" src="https://github.com/user-attachments/assets/b2f0bf6e-b3cf-4563-b932-e6bccee9b8d4" />
+<img width="257" height="545" alt="image" src="https://github.com/user-attachments/assets/9339905f-ef5e-425b-84c8-633ca6688d9c" />
+
+(Realmente no se debería tener vistas, pero igual quisimos modelarlo)
 ---
 
 ## HU12 – Objetivos de ahorro
@@ -270,6 +275,6 @@ Como usuario Premium, quiero definir metas de ahorro.
 - [ ] Ver progreso
 - [ ] Editar o eliminar objetivo
 ### Vistas
-<img width="700" height="503" alt="image" src="https://github.com/user-attachments/assets/5895c1e2-5f90-4af8-b0ef-f19fc6244984" />
-<img width="266" height="531" alt="image" src="https://github.com/user-attachments/assets/f643cfbd-1d3e-402c-9db7-f1ae45dbc3c3" />
+<img width="759" height="540" alt="image" src="https://github.com/user-attachments/assets/5895c1e2-5f90-4af8-b0ef-f19fc6244984" />
+<img width="257" height="545" alt="image" src="https://github.com/user-attachments/assets/f643cfbd-1d3e-402c-9db7-f1ae45dbc3c3" />
 
