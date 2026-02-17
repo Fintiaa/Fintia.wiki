@@ -256,7 +256,9 @@ Como usuario Premium, quiero comparar gastos entre meses.
 - [ ] Gráficas comparativas
 
 ### Vistas
-<img width="759" height="540" alt="image" src="https://github.com/user-attachments/assets/d07b4463-7fed-4af6-a275-f5829692b3f0" />
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/d07b4463-7fed-4af6-a275-f5829692b3f0" />
+<img width="257" height="545" alt="image" src="https://github.com/user-attachments/assets/3ad01a64-7d2d-4f4f-b437-256effc61cdf" />
+
 
 ---
 
@@ -274,7 +276,7 @@ Como usuario Free, quiero recibir recordatorios para registrar gastos.
 - [ ] No intrusivo
 
 ### Vistas
-<img width="759" height="540" src="https://github.com/user-attachments/assets/b2f0bf6e-b3cf-4563-b932-e6bccee9b8d4" />
+<img width="750" height="540" src="https://github.com/user-attachments/assets/b2f0bf6e-b3cf-4563-b932-e6bccee9b8d4" />
 <img width="257" height="545" alt="image" src="https://github.com/user-attachments/assets/9339905f-ef5e-425b-84c8-633ca6688d9c" />
 
 #(Realmente este no debería tener vistas, pero igual quisimos modelarlo)
@@ -293,6 +295,6 @@ Como usuario Premium, quiero definir metas de ahorro.
 - [ ] Ver progreso
 - [ ] Editar o eliminar objetivo
 ### Vistas
-<img width="759" height="540" alt="image" src="https://github.com/user-attachments/assets/5895c1e2-5f90-4af8-b0ef-f19fc6244984" />
+<img width="750" height="450" alt="image" src="https://github.com/user-attachments/assets/5895c1e2-5f90-4af8-b0ef-f19fc6244984" />
 <img width="257" height="545" alt="image" src="https://github.com/user-attachments/assets/f643cfbd-1d3e-402c-9db7-f1ae45dbc3c3" />
 
