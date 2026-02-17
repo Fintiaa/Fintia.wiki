@@ -34,7 +34,7 @@ Como usuario Free, quiero registrar, editar y eliminar mis transacciones (gastos
 - [ ] Crear transacción con monto, fecha, categoría y descripción
 - [ ] Editar transacciones existentes
 - [ ] Eliminar transacciones
-- [ ] Listado filtrable por fecha y categoría
+- [ ] Buscar transacciones
 - [ ] Actualización automática del dashboard
 
 ### Reglas de negocio
