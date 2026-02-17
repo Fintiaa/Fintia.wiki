@@ -146,6 +146,10 @@ Como usuario Premium, quiero definir límites de gasto, para controlar mi presup
 - [ ] Editar presupuesto
 - [ ] Visualizar progreso
 - [ ] Reinicio mensual
+### Vistas
+<img width="182" height="263" alt="image" src="https://github.com/user-attachments/assets/9c37db40-dfff-48c1-bc21-0f5949f34008" />
+<img width="186" height="247" alt="image" src="https://github.com/user-attachments/assets/bf306ae8-1731-4942-9607-8c3d14a648da" />
+
 
 ---
 
