@@ -51,7 +51,7 @@ El balance financiero refleja correctamente la información ingresada.
 ### Vistas
 <img width="676" height="278" alt="Screenshot 2026-02-16 at 9 24 57 PM" src="https://github.com/user-attachments/assets/1b44e5dd-5a82-45a3-920d-56de5c74e63b" />
 <img width="263" height="441" alt="Screenshot 2026-02-16 at 9 27 06 PM" src="https://github.com/user-attachments/assets/09ffedea-49f0-44fb-b1fc-04e8d537e9dd" />
-<img width="250" height="338" alt="Screenshot 2026-02-16 at 9 27 24 PM" src="https://github.com/user-attachments/assets/f26d8da1-c214-4222-ac5b-3e8569e723ea" />
+<img width="369" height="504" alt="Screenshot 2026-02-16 at 9 54 02 PM" src="https://github.com/user-attachments/assets/4cdbb089-682b-445e-a13e-369ecd5ced35" />
 
 
 ---
@@ -110,9 +110,7 @@ Como usuario Free, quiero asignar categorías a mis transacciones, para analizar
 Toda transacción debe tener categoría asignada.
 
 ### Vistas
-<img width="439" height="284" alt="Screenshot 2026-02-16 at 9 38 52 PM" src="https://github.com/user-attachments/assets/1b449d7b-4a62-475f-b527-afbbc3f5d7c4" />
-<img width="254" height="460" alt="Screenshot 2026-02-16 at 9 39 19 PM" src="https://github.com/user-attachments/assets/7c18d823-1d6b-47cd-9b1c-b27d35eda7e0" />
-
+La asignación de categorías esta integrada dentro de la creación de transacciones [HU01](#hu01--gestión-de-transacciones-crud)
 
 ---
 
