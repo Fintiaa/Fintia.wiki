@@ -47,6 +47,7 @@ Monto, fecha, tipo, categoría, descripción
 
 ### Resultado esperado
 El balance financiero refleja correctamente la información ingresada.
+<img width="676" height="278" alt="Screenshot 2026-02-16 at 9 24 57 PM" src="https://github.com/user-attachments/assets/1b44e5dd-5a82-45a3-920d-56de5c74e63b" />
 
 ---
 
