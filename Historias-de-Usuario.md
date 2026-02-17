@@ -149,6 +149,8 @@ Como usuario Premium, quiero definir límites de gasto, para controlar mi presup
 ### Vistas
 <img width="182" height="263" alt="image" src="https://github.com/user-attachments/assets/9c37db40-dfff-48c1-bc21-0f5949f34008" />
 <img width="186" height="247" alt="image" src="https://github.com/user-attachments/assets/bf306ae8-1731-4942-9607-8c3d14a648da" />
+<img width="472" height="266" alt="image" src="https://github.com/user-attachments/assets/f3e58fa7-23fa-4386-b5e2-f06a30f3288d" />
+
 
 
 ---
@@ -170,6 +172,8 @@ Como usuario Premium, quiero recibir alertas cuando supere mis límites.
 
 ### Vistas
 <img width="204" height="213" alt="image" src="https://github.com/user-attachments/assets/7bcb0851-a0e7-4f43-9852-6774e1d8cab7" />
+<img width="594" height="185" alt="image" src="https://github.com/user-attachments/assets/2fef4db5-5b7d-4028-a83d-828a42f9ae5e" />
+
 
 ---
 
