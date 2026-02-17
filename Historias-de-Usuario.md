@@ -85,6 +85,11 @@ Transacciones registradas del usuario
 ### Resultado esperado
 El usuario comprende su estado financiero de forma inmediata.
 
+### Vistas
+<img width="257" height="545" alt="Screenshot 2026-02-16 at 9 37 50 PM" src="https://github.com/user-attachments/assets/015a03c2-a5f6-435c-b55e-db6f4ac5af76" />
+<img width="759" height="540" alt="Screenshot 2026-02-16 at 9 38 14 PM" src="https://github.com/user-attachments/assets/2b769351-6e06-4bc5-b491-04d2f411af91" />
+
+
 ---
 
 ## HU03 – Categorización de transacciones
@@ -103,6 +108,11 @@ Como usuario Free, quiero asignar categorías a mis transacciones, para analizar
 
 ### Reglas de negocio
 Toda transacción debe tener categoría asignada.
+
+### Vistas
+<img width="439" height="284" alt="Screenshot 2026-02-16 at 9 38 52 PM" src="https://github.com/user-attachments/assets/1b449d7b-4a62-475f-b527-afbbc3f5d7c4" />
+<img width="254" height="460" alt="Screenshot 2026-02-16 at 9 39 19 PM" src="https://github.com/user-attachments/assets/7c18d823-1d6b-47cd-9b1c-b27d35eda7e0" />
+
 
 ---
 
