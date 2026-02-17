@@ -180,6 +180,11 @@ Como usuario Premium, quiero exportar reportes financieros.
 - [ ] Exportar PDF o Excel
 - [ ] Incluir gráficos
 
+### Vista
+<img width="267" height="551" alt="image" src="https://github.com/user-attachments/assets/a31976f0-9659-4428-8dd3-f790646b5e54" />
+<img width="630" height="334" alt="image" src="https://github.com/user-attachments/assets/19164b2a-0b54-4fa8-865f-6627d0f324cc" />
+
+
 ---
 
 ## HU08 – Categorías personalizadas
