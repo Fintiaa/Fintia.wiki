@@ -131,6 +131,9 @@ Como usuario Premium, quiero que mis transacciones se sincronicen automáticamen
 ### Reglas de negocio
 La sincronización solo aplica para usuarios premium activos.
 
+### Vistas
+No se incluye una vista para esta funcionalidad, ya que corresponde únicamente a lógica del sistema. La sincronización se realiza mediante un botón ubicado en Transacciones.
+
 ---
 
 ## HU05 – Presupuestos por categoría
