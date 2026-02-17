@@ -259,7 +259,7 @@ Como usuario Free, quiero recibir recordatorios para registrar gastos.
 <img width="759" height="540" src="https://github.com/user-attachments/assets/b2f0bf6e-b3cf-4563-b932-e6bccee9b8d4" />
 <img width="257" height="545" alt="image" src="https://github.com/user-attachments/assets/9339905f-ef5e-425b-84c8-633ca6688d9c" />
 
-(Realmente no se debería tener vistas, pero igual quisimos modelarlo)
+#(Realmente este no se debería tener vistas, pero igual quisimos modelarlo)
 ---
 
 ## HU12 – Objetivos de ahorro
